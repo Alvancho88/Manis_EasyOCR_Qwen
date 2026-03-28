@@ -1,0 +1,1 @@
+# Manis_EasyOCR_Qwen
